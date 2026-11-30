@@ -30,6 +30,8 @@ jobs:
 
           channel: stable
 
+          flutter-version: '3.32.8'
+          
       - name: Install Dependencies
 
         run: flutter pub get
