@@ -30,7 +30,7 @@ jobs:
 
           channel: stable
 
-          flutter-version: '3.32.8'
+          flutter-version: '3.35.7'
           
       - name: Install Dependencies
 
